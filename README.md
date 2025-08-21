@@ -1,6 +1,6 @@
-# Unciv - Civ V remake for Android & Desktop
 
-![](/extraImages/GithubPreviewImage.jpg)
+
+![](/xtraImages/GithubPreviewImage.jpg)
 
 [![Google Play](https://img.shields.io/static/v1?label=Google&message=Play&logo=google-play)](https://play.google.com/store/apps/details?id=com.unciv.app)
 [![F-Droid](https://img.shields.io/f-droid/v/com.unciv.app?logo=f-droid)](https://f-droid.org/en/packages/com.unciv.app/)
